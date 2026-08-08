@@ -1,0 +1,23 @@
+# Xcode user-specific files
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+
+# Build products
+build/
+DerivedData/
+
+# CocoaPods (not using, but just in case)
+Pods/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# macOS junk
+.DS_Store
+*.swp
+*~
+
+# Firebase config (contains API keys — add manually per machine)
+# GoogleService-Info.plist
